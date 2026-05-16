@@ -1,0 +1,13 @@
+[
+  {
+    "modid": "hoboclient",
+    "name": "Hobo Client",
+    "description": "A Minecraft utility client for Hypixel.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "",
+    "authorList": ["You"],
+    "credits": "",
+    "dependencies": []
+  }
+]
